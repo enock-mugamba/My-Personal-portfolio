@@ -1,38 +1,25 @@
+
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { useState } from "react";
 
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
-    author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
-    avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+      "Enock approaches development with curiosity and a willingness to learn. He takes time to understand problems and works towards building practical solutions rather than just writing code.",
+    author: "Matovu Ken",
+    role: "CEO, Uvotam Company",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
-    author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
-    avatar:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "Working with Enock has shown his ability to take an idea and turn it into something functional. He is always exploring better ways to approach challenges and improve his work.",
+    author: "Namusoso Eric",
+    role: "General Manager, MetaPlant Rwanda",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
-    author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
-    avatar:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
-  },
-  {
-    quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "David Kim",
-    role: "CEO, Innovation Hub",
-    avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
+      "Enock is eager to learn, open to feedback, and committed to improving his technical skills. His interest in software development goes beyond coursework, especially through his personal projects.",
+    author: "Tamale SSali Mzamiru",
+    role: "HOD ICT, Ministry of Health",
   },
 ];
 
@@ -48,6 +35,7 @@ export const Testimonials = () => {
       (prev) => (prev - 1 + testimonials.length) % testimonials.length
     );
   };
+
   return (
     <section id="testimonials" className="py-32 relative overflow-hidden">
       <div
@@ -76,12 +64,12 @@ export const Testimonials = () => {
           font-bold mt-4 mb-6 animate-fade-in 
           animation-delay-100 text-secondary-foreground"
           >
-            Kind words from{" "}
+            Good work starts with{" "}
             <span
               className="font-serif italic 
             font-normal text-white"
             >
-              amazing people.
+              good collaboration.
             </span>
           </h2>
         </div>
@@ -99,19 +87,12 @@ export const Testimonials = () => {
                 "{testimonials[activeIdx].quote}"
               </blockquote>
 
-              <div className="flex items-center gap-4">
-                <img
-                  src={testimonials[activeIdx].avatar}
-                  alt={testimonials[activeIdx].author}
-                  className="w-14 h-14 rounded-full object-cover ring-2 ring-primary/20"
-                />
-                <div>
-                  <div className="font-semibold">
-                    {testimonials[activeIdx].author}
-                  </div>
-                  <div className="text-sm text-muted-foreground">
-                    {testimonials[activeIdx].role}
-                  </div>
+              <div>
+                <div className="font-semibold">
+                  {testimonials[activeIdx].author}
+                </div>
+                <div className="text-sm text-muted-foreground">
+                  {testimonials[activeIdx].role}
                 </div>
               </div>
             </div>
